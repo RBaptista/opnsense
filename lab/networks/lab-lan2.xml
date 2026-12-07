@@ -1,0 +1,10 @@
+<!--
+  Site 2 LAN (behind pfSense) for PRACTICE 6.3 site-to-site.
+  Isolated like lab-lan: no <forward>, no <dhcp>; pfSense is the gateway and DHCP server.
+  The host gets 192.168.2.250 here only to reach pfSense's webGUI (https://192.168.2.1).
+-->
+<network>
+  <name>lab-lan2</name>
+  <bridge name="virbr-lan2" stp="on" delay="0"/>
+  <ip address="192.168.2.250" netmask="255.255.255.0"/>
+</network>

@@ -1,0 +1,9 @@
+<!--
+  Parking network for pfSense's old DMZ NIC (vtnet2) during 6.3.
+  pfSense and OPNsense both use 172.16.10.1 on lab-dmz, so pfSense's DMZ NIC is moved here
+  to avoid an IP clash. Isolated, no host IP, nothing else attached.
+-->
+<network>
+  <name>lab-dmz2</name>
+  <bridge name="virbr-dmz2" stp="on" delay="0"/>
+</network>

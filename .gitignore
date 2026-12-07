@@ -1,0 +1,8 @@
+*.iso
+*.iso.bz2
+*.img
+*.qcow2
+.env
+automation/.env
+automation/out/
+api_key/
